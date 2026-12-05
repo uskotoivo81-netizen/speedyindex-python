@@ -4,13 +4,13 @@ build-backend = "hatchling.build"
 
 [project]
 name = "speedyindex"
-version = "0.2.0"
+version = "0.2.1"
 description = "Python client and CLI for the SpeedyIndex API: Google, Bing and Yandex index checks, link indexing, Google Rank Tracker and webhooks."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.8"
 authors = [{ name = "SpeedyIndex" }]
-keywords = ["seo", "google index checker", "indexing", "backlinks", "speedyindex", "search console", "bing", "yandex", "rank tracker", "serp", "keyword position"]
+keywords = ["seo", "google index checker", "indexing", "backlinks", "speedyindex", "search console", "bing", "yandex", "rank tracker", "serp", "keyword position", "claude", "mcp"]
 classifiers = [
   "Development Status :: 4 - Beta",
   "Intended Audience :: Developers",
@@ -25,6 +25,7 @@ dependencies = []
 Homepage = "https://en.speedyindex.com/"
 Documentation = "https://en.speedyindex.com/api.php"
 Source = "https://github.com/uskotoivo81-netizen/speedyindex-python"
+"Claude connector" = "https://en.speedyindex.com/claude-connector/"
 
 [project.scripts]
 speedyindex = "speedyindex.cli:main"

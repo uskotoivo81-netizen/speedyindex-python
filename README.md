@@ -10,6 +10,10 @@
 - **Backlink checks**: find links to your domains on donor pages
 - `speedyindex` CLI for quick jobs from the shell
 
+## Prefer to ask in plain English? Use Claude
+
+The same tasks are available without Python through the SpeedyIndex connector in the [Claude connectors directory](https://claude.ai/directory/connectors/speedyindex). In Claude, click **+** → **Plugins** → **Add or manage plugins**, search for SpeedyIndex, click **Connect** and paste the same API key; then ask "Check if these URLs are indexed in Google." Setup video: [SpeedyIndex Claude connector page](https://en.speedyindex.com/claude-connector/?utm_source=pypi&utm_medium=referral&utm_campaign=claude_directory_dec26). Tasks started from Claude live in the same account, so `speedyindex report TASK_ID` can export them.
+
 ## Install
 
 ```bash
